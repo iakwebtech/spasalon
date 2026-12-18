@@ -1,0 +1,88 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+    --spa-primary: #6f42c1;
+    --spa-primary-dark: #563098;
+    --spa-gold: #c89b3c;
+    --spa-bg: #f6f4fa;
+    --spa-surface: #ffffff;
+    --spa-text: #1f1b2e;
+    --spa-muted: #6c6880;
+    --spa-border: #e6e1f0;
+    --spa-sidebar-w: 260px;
+}
+
+[data-bs-theme="dark"] {
+    --spa-bg: #12101a;
+    --spa-surface: #1b1826;
+    --spa-text: #f1eef9;
+    --spa-muted: #a29bb8;
+    --spa-border: #2e2940;
+}
+
+body {
+    background-color: var(--spa-bg);
+    color: var(--spa-text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.spa-sidebar {
+    width: var(--spa-sidebar-w);
+    min-height: 100vh;
+    background: var(--spa-surface);
+    border-inline-end: 1px solid var(--spa-border);
+    transition: width 0.2s ease, margin 0.2s ease;
+}
+
+.spa-sidebar.collapsed {
+    width: 74px;
+}
+
+.spa-sidebar .nav-link {
+    color: var(--spa-muted);
+    border-radius: 10px;
+    padding: 0.6rem 0.9rem;
+    margin: 2px 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.spa-sidebar .nav-link:hover,
+.spa-sidebar .nav-link.active {
+    background: rgba(111, 66, 193, 0.12);
+    color: var(--spa-primary);
+}
+
+.spa-card {
+    background: var(--spa-surface);
+    border: 1px solid var(--spa-border);
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(31, 27, 46, 0.04);
+}
+
+.btn-spa {
+    background-color: var(--spa-primary);
+    border-color: var(--spa-primary);
+    color: #fff;
+}
+
+.btn-spa:hover {
+    background-color: var(--spa-primary-dark);
+    border-color: var(--spa-primary-dark);
+    color: #fff;
+}
+
+.pos-tile {
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.12s ease;
+    min-height: 92px;
+    user-select: none;
+}
+
+.pos-tile:hover {
+    transform: translateY(-2px);
+    border-color: var(--spa-primary) !important;
+}
